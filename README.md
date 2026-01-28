@@ -22,7 +22,7 @@ Here are some ideas to get you started:
 
 😄 Glad you stopped by my profile – feel free to reach out and connect with me! 😄
 
-- I’m currently a Development Engineer, focusing on Java backend development and AI large model applications.
+- I’m currently a Development Engineer, focusing on Java backend development and AI model applications.
 - I work at Alibaba.
 - You can contact me via:
   - Email: yangzd1993@foxmail.com
