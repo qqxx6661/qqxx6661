@@ -37,9 +37,9 @@ Here are some ideas to get you started:
 
 😄很高兴你点开了我的主页，欢迎与我交流😄
 
-- 我目前是一名开发工程师，主攻Java后端和AI大模型应用领域。
-- 目前就职于阿里巴巴。
-- 你可以通过邮箱联系我：yangzd1993@foxmail.com 个人微信：yangzd1102（请务必注明来意，例如交流开源等）
+- 我目前是一名诞生于古法编程时代的开发工程师，学算法，搞架构。目前正在积极地拥抱AI，借助AI以前所未有的效率推进一切可能性。
+- 目前就职于阿里巴巴，负责大型在线交易、营销、价格系统。
+- 联系我：yangzd1993@foxmail.com 个人微信：yangzd1102（请务必注明来意，例如交流开源等）
 - 我的技术博客：@公众号：后端技术漫谈 / [博客](https://monitor4all.cn/) / [CSDN](http://blog.csdn.net/qqxx6661) / [知乎](https://www.zhihu.com/people/yang-zhen-dong-1/) / [掘金](https://juejin.im/user/5b48015ce51d45191462ba55)
 
 [![Anurag's github stats](https://github-stats-extended.vercel.app/api?username=qqxx6661&count_private=true&show_icons=true&theme=graywhite)](https://github.com/anuraghazra/github-readme-stats)
