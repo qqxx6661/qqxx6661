@@ -20,13 +20,12 @@ Here are some ideas to get you started:
 ### Hi there 👋
 -->
 
-😄 Glad you stopped by my profile – feel free to reach out and connect with me! 😄
+😄 Thanks for stopping by! I’d love to hear from you. 😄
 
-- I’m currently a Development Engineer, focusing on Java backend development and AI model applications.
-- I work at Alibaba.
-- You can contact me via:
-  - Email: yangzd1993@foxmail.com
-  - WeChat: yangzd1102 (Please specify the purpose of your contact, e.g., open source collaboration)
+- I’m a software engineer who learned to code the old-fashioned way. I study algorithms and design software systems. These days, I use AI to explore new ideas and turn them into working software faster than ever.
+- At Alibaba, I’m responsible for large-scale systems that handle online transactions, marketing campaigns, and pricing.
+- Email me at yangzd1993@foxmail.com or add me on WeChat (`yangzd1102`). When you add me, please mention why you’re reaching out (e.g., to collaborate on an open source project).
+- I write about software engineering on my WeChat official account **后端技术漫谈**, [my blog](https://monitor4all.cn/), [CSDN](http://blog.csdn.net/qqxx6661), [Zhihu](https://www.zhihu.com/people/yang-zhen-dong-1/), and [Juejin](https://juejin.im/user/5b48015ce51d45191462ba55).
 
 
 ![](https://readme-typing-svg.demolab.com/?lines=你好，很高兴你能来+👋)
